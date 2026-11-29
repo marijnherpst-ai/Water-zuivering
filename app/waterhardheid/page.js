@@ -233,8 +233,12 @@ export default async function WaterhardheidPage() {
                 <Link href="/waterhardheid/amsterdam" className="underline hover:text-ink">waterhardheid Amsterdam</Link>,{' '}
                 <Link href="/waterhardheid/rotterdam" className="underline hover:text-ink">Rotterdam</Link>,{' '}
                 <Link href="/waterhardheid/utrecht" className="underline hover:text-ink">Utrecht</Link>,{' '}
-                <Link href="/waterhardheid/eindhoven" className="underline hover:text-ink">Eindhoven</Link> en{' '}
-                <Link href="/waterhardheid/den-haag" className="underline hover:text-ink">Den Haag</Link>. Meer over het drinkwater in je stad lees je op onze pagina&apos;s over{' '}
+                <Link href="/waterhardheid/eindhoven" className="underline hover:text-ink">Eindhoven</Link>,{' '}
+                <Link href="/waterhardheid/den-haag" className="underline hover:text-ink">Den Haag</Link>,{' '}
+                <Link href="/waterhardheid/breda" className="underline hover:text-ink">Breda</Link>,{' '}
+                <Link href="/waterhardheid/tilburg" className="underline hover:text-ink">Tilburg</Link>,{' '}
+                <Link href="/waterhardheid/haarlem" className="underline hover:text-ink">Haarlem</Link> en{' '}
+                <Link href="/waterhardheid/leiden" className="underline hover:text-ink">Leiden</Link>. Meer over het drinkwater in je stad lees je op onze pagina&apos;s over{' '}
                 <Link href="/kennisbank/drinkwater-amsterdam" className="underline hover:text-ink">Amsterdam</Link>,{' '}
                 <Link href="/kennisbank/drinkwater-rotterdam" className="underline hover:text-ink">Rotterdam</Link>,{' '}
                 <Link href="/kennisbank/kraanwater-utrecht" className="underline hover:text-ink">Utrecht</Link> en{' '}
