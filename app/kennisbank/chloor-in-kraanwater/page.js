@@ -166,7 +166,7 @@ export default function Page() {
                 Chloor hecht zich goed aan <strong className="text-ink">actieve kool</strong>. Daarom halen bijna alle waterfilters het eruit: een filterkan, een <Link href="/waterfilter-kraan" className="underline hover:text-ink">waterfilter kraan</Link> en ook het koolstofvoorfilter van een <Link href="/waterfiltersysteem" className="underline hover:text-ink">waterfiltersysteem</Link> met osmose. Het <Link href="/winkel/ppc-filter" className="underline hover:text-ink">PPC-voorfilter</Link> van Water-zuivering combineert katoen met een koolstofblok en haalt restchloor weg voordat het water het membraan bereikt.
               </p>
               <p className="mt-4 text-dim leading-relaxed">
-                Heb je geen filter? Laat water dan een tijdje in een open kan staan. Chloor verdampt langzaam, en de smaak wordt minder. In Nederland heb je dat meestal niet nodig; op vakantie kan het helpen. Welk filter bij jou past, lees je in <Link href="/kennisbank/kraanwater-filteren" className="underline hover:text-ink">kraanwater filteren</Link>.
+                Heb je geen filter? Laat water dan een tijdje in een open kan staan. Chloor verdampt langzaam, en de smaak wordt minder. In Nederland heb je dat meestal niet nodig; op vakantie kan het helpen. Welk filter bij jou past, lees je in <Link href="/kennisbank/kraanwater-filteren" className="underline hover:text-ink">kraanwater filteren</Link>. Ruikt of smaakt je water naar iets anders, zoals metaal of rotte eieren? Kijk dan bij <Link href="/kennisbank/kraanwater-smaak-en-geur" className="underline hover:text-ink">kraanwater smaakt of ruikt raar</Link>.
               </p>
             </div>
           </div>

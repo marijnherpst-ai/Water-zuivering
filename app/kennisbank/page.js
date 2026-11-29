@@ -27,6 +27,20 @@ const ARTICLES = [
     excerpt: 'Wanneer het veilig is, wat eau non potable betekent en hoe je de chloorsmaak kwijtraakt.',
   },
   {
+    href: '/kennisbank/alkalisch-water',
+    image: '/assets/img/glas-water.webp',
+    category: 'Drinkwater',
+    title: 'Alkalisch water: wat is het en heb je het nodig?',
+    excerpt: 'Wat basisch water is, hoe het gemaakt wordt en wat onafhankelijke bronnen zeggen over de gezondheid.',
+  },
+  {
+    href: '/kennisbank/kraanwater-smaak-en-geur',
+    image: '/assets/img/een-kraan.jpg',
+    category: 'Drinkwater',
+    title: 'Kraanwater smaakt of ruikt raar: zo vind je de oorzaak',
+    excerpt: 'Metaal, rotte eieren of muf: per smaak en geur de oorzaak en wat je zelf doet.',
+  },
+  {
     href: '/kennisbank/ramen-wassen-met-osmosewater',
     image: '/assets/img/een-kraan.jpg',
     category: 'Osmose',

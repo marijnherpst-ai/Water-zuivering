@@ -111,6 +111,8 @@ export default function sitemap() {
     { path: '/kennisbank/kraanwater-temperatuur', priority: 0.5, changeFrequency: 'monthly' },
     { path: '/kennisbank/waterhardheid-testen', priority: 0.5, changeFrequency: 'monthly' },
     { path: '/kennisbank/kraanwater-frankrijk', priority: 0.5, changeFrequency: 'monthly' },
+    { path: '/kennisbank/alkalisch-water', priority: 0.5, changeFrequency: 'monthly' },
+    { path: '/kennisbank/kraanwater-smaak-en-geur', priority: 0.5, changeFrequency: 'monthly' },
     { path: '/kennisbank/ramen-wassen-met-osmosewater', priority: 0.5, changeFrequency: 'monthly' },
     { path: '/kennisbank/waterfilter-zelf-maken', priority: 0.5, changeFrequency: 'monthly' },
     { path: '/kennisbank/waterzuivering-nederland', priority: 0.5, changeFrequency: 'monthly' },
