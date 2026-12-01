@@ -2,7 +2,7 @@ import OntkalkGids from '@/components/kennisbank/OntkalkGids';
 
 export const metadata = {
   alternates: { canonical: '/kennisbank/waterkoker-ontkalken' },
-  title: 'Waterkoker ontkalken: zo doe je het — Water-zuivering',
+  title: 'Waterkoker ontkalken met azijn of citroenzuur: zo doe je het',
   description:
     'Waterkoker ontkalken in vier stappen met azijn, citroenzuur of citroensap. Wat je nodig hebt, hoe lang het inwerkt en hoe je de smaak weer kwijtraakt.',
   openGraph: {
@@ -16,7 +16,8 @@ export const metadata = {
 const G = {
   slug: 'waterkoker-ontkalken',
   gepubliceerd: '2026-11-16',
-  bijgewerkt: '16 november 2026',
+  gewijzigd: '2026-12-01',
+  bijgewerkt: '1 december 2026',
   headline: 'Waterkoker ontkalken: zo doe je het',
   description:
     'Waterkoker ontkalken in vier stappen met azijn, citroenzuur of citroensap. Wat je nodig hebt, hoe lang het inwerkt en hoe je de smaak weer kwijtraakt.',
@@ -84,6 +85,13 @@ const G = {
       ],
     },
     {
+      kop: 'Kun je water ontkalken door het te koken?',
+      tekst: [
+        'Gedeeltelijk. Bij het koken slaat een deel van de kalk neer. Dat is precies de witte laag die je in je waterkoker ziet. Het water dat je schenkt, bevat dan iets minder kalk, maar het is niet kalkvrij. Een ander deel van de mineralen blijft gewoon opgelost.',
+        'Wil je zelf water ontkalken voor bijvoorbeeld een strijkijzer of een plant, dan heb je meer aan gedemineraliseerd water of osmosewater. Een filterkan haalt een deel van de kalk weg. Een osmosesysteem haalt vrijwel alle kalk uit je drinkwater. Meer over kalk in water en hoe je het eruit haalt, lees je bij [[kalkaanslag in huis|/kennisbank/kalkaanslag-in-huis]].',
+      ],
+    },
+    {
       kop: 'Glas, roestvrij staal of kunststof: wat verschilt?',
       tekst: [
         'Het stappenplan is voor alle soorten hetzelfde, maar je merkt kleine verschillen.',
@@ -134,6 +142,7 @@ const G = {
     ['Hoe lang moet het ontkalkmiddel in de waterkoker blijven?', 'Meestal ongeveer een half uur nadat het mengsel is gekookt. Bij een dikke laag kan het langer, soms een paar uur, mits de handleiding het toestaat.'],
     ['Mijn waterkoker ruikt na het ontkalken naar azijn. Wat nu?', 'Spoel de koker twee keer met vers water en kook dat telkens weg. Laat de koker daarna met de deksel open drogen. Citroenzuur geeft veel minder geur dan azijn.'],
     ['Hoe vaak moet je een waterkoker ontkalken?', 'Ontkalk zodra je een laag ziet op de bodem of het element. In een stad met zacht water is dat minder vaak nodig dan bij gemiddeld hard water.'],
+    ['Wordt water kalkvrij als je het kookt?', 'Nee. Een deel van de kalk slaat neer in de waterkoker, maar het water is daarna niet kalkvrij.'],
     ['Is kalk in een waterkoker schadelijk om te drinken?', 'Nee. Kalk bestaat uit calcium en magnesium en is niet schadelijk. Het kan wel de smaak en het uiterlijk van thee of koffie beïnvloeden.'],
   ],
   gerelateerd: [

@@ -46,6 +46,8 @@ const FAQ = [
   ['Werken waterzuiveringstabletten tegen alles?', 'Nee. Tabletten op basis van chloor of chloordioxide doden bacteriën en virussen, maar werken trager tegen sommige parasieten. Chemische stoffen zoals pesticiden of zware metalen halen ze niet weg.'],
   ['Hoe lang kun je kraanwater bewaren voor je noodpakket?', 'Kraanwater dat je schoon aftapt in goed afsluitbare flessen, tot de rand gevuld en koel en donker bewaard, kun je volgens de drinkwaterbedrijven een halfjaar laten staan. Ververs het daarna. Verzegeld flessenwater uit de winkel kun je tot de houdbaarheidsdatum bewaren.'],
   ['Kun je regenwater filteren tot drinkwater?', 'In een noodgeval kan het, als je het eerst filtert en daarna goed doorkookt. Koken doodt bacteriën, maar haalt chemische stoffen zoals PFAS niet weg. Voor dagelijks gebruik is regenwater daarom geen drinkwater. Gebruik het voor de tuin of het toilet.'],
+  ['Kun je slootwater drinkbaar maken?', 'Alleen in een echte noodsituatie. Kies helder, stromend water zonder blauwalg, laat het bezinken, filter het en kook het daarna goed door. Chemische stoffen gaan er zo niet uit.'],
+  ['Hoe zuiver je water zonder chemicaliën?', 'Door te koken, met een noodfilter of met zonlicht: helder water in een doorzichtige PET-fles minstens zes uur in de volle zon leggen. Koken is het betrouwbaarst.'],
   ['Werkt een osmosesysteem als de waterleiding uitvalt?', 'Nee. Een osmosesysteem onder het aanrecht heeft waterdruk uit de leiding en stroom nodig. Valt de watervoorziening uit, dan heb je een voorraad, een noodfilter of tabletten nodig.'],
   ['Wat moet ik doen bij een kookadvies?', 'Gebruik geen kraanwater zonder het eerst te koken om te drinken, tanden te poetsen, eten klaar te maken of ijsblokjes te maken. Volg de instructies en de kooktijd van je waterbedrijf, ook als je een waterfilter hebt.'],
 ];
@@ -55,7 +57,7 @@ export default function Page() {
     <>
       <ArticleSchema
         datePublished="2026-11-06"
-        dateModified="2026-11-06"
+        dateModified="2026-12-01"
         headline="Water zuiveren in een noodsituatie: wat werkt echt?"
         description="Koken, filteren en tabletten vergeleken, met hoeveel water je bewaart en wat je doet bij een kookadvies."
         image="https://www.water-zuivering.nl/assets/img/een-kraan.jpg"
@@ -86,7 +88,7 @@ export default function Page() {
             <KortAntwoord bron={{ naam: 'Denk vooruit (Rijksoverheid)', url: 'https://www.denkvooruit.nl' }}>
               Bewaar minimaal 9 liter water per persoon voor drie dagen. Hoe je dat schoon aftapt en hoe lang het goed blijft, lees je in <Link href="/kennisbank/kraanwater-bewaren" className="underline hover:text-ink">kraanwater bewaren</Link>. Moet je toch water zuiveren in een noodsituatie, laat het dan eerst bezinken en giet het door een schone doek. Kook het daarna een paar minuten goed door, of gebruik een noodfilter of zuiveringstabletten. Bij een kookadvies volg je altijd de instructies van je waterbedrijf.
             </KortAntwoord>
-            <AuteurRegel bijgewerkt="6 november 2026" />
+            <AuteurRegel bijgewerkt="1 december 2026" />
           </div>
         </section>
 
@@ -180,6 +182,10 @@ export default function Page() {
             <p className="mt-3 text-dim leading-relaxed">
               Tabletten op basis van chloor of chloordioxide passen in elk noodpakket. Ze doden bacteriën en virussen, maar werken trager tegen parasieten zoals Cryptosporidium; chloordioxide doet dat beter dan chloor. Houd je aan de wachttijd op de verpakking en filter troebel water eerst, want vuil maakt de tabletten minder effectief. In Nederland gebruiken drinkwaterbedrijven geen chloor, maar in een noodsituatie is het een stuk beter dan ongezuiverd water drinken.
             </p>
+            <h3 className="mt-8 font-display text-xl font-bold text-ink">Water zuiveren zonder chemicaliën</h3>
+            <p className="mt-3 text-dim leading-relaxed">
+              Wil je geen tabletten gebruiken, dan heb je drie opties: koken, een noodfilter, of zonlicht. Die laatste methode heet SODIS: je vult een doorzichtige plastic PET-fles van maximaal drie liter met helder water en legt hem minstens zes uur in de zon. Is meer dan de helft van de lucht bewolkt, dan zijn twee dagen nodig. Het uv-licht doodt dan de meeste ziekteverwekkers. Het werkt alleen met helder water, dus filter troebel water eerst. Meer uitleg staat bij <a href="https://www.sodis.ch/methode/anwendung/index_EN.html" target="_blank" rel="noopener noreferrer" className="underline hover:text-ink">SODIS (Eawag)</a>. Koken blijft de zekerste methode als je gas of stroom hebt.
+            </p>
             <TussenCta titel="Geen noodsituatie, wel twijfels over je kraanwater?">
               Een osmosesysteem onder het aanrecht filtert dagelijks PFAS, medicijnresten, lood en kalk uit je kraanwater. Bij een kookadvies of storing volg je wel altijd eerst het advies van je waterbedrijf.
             </TussenCta>
@@ -224,6 +230,19 @@ export default function Page() {
             </p>
             <p className="mt-4 text-dim leading-relaxed">
               Eén ding lost koken niet op: chemische stoffen. Onderzoekers van de Universiteit van Stockholm lieten in 2022 zien dat regenwater overal ter wereld PFAS bevat, vaak meer dan de strengste advieswaarden voor drinkwater toestaan. Die stoffen blijven in het water, hoe lang je ook kookt. Voor een paar dagen in een noodgeval is dat geen ramp. Voor elke dag wel. Daarom is regenwater prima voor de tuin, de auto en het toilet, maar geen vervanging van kraanwater. Hoe dat in de waterleiding zit, lees je in <Link href="/kennisbank/pfas-in-kraanwater" className="underline hover:text-ink">PFAS in kraanwater</Link>.
+            </p>
+            <h2 className="mt-12 font-display text-2xl md:text-3xl font-extrabold tracking-tight">Slootwater of rivierwater zuiveren</h2>
+            <p className="mt-4 text-dim leading-relaxed">
+              Is er echt geen ander water, dan kun je in het uiterste geval ook water uit een sloot, vijver of rivier drinkbaar maken. Het is wel de laatste keus, want oppervlaktewater bevat meer ziekteverwekkers en vaak ook mest, bestrijdingsmiddelen of andere stoffen. Zo verklein je het risico:
+            </p>
+            <ul className="mt-4 space-y-2 text-dim leading-relaxed list-disc pl-5">
+              <li><strong className="text-ink">Kies helder, stromend water</strong>, niet vlak bij akkers, industrie, een riooluitlaat of een weg.</li>
+              <li><strong className="text-ink">Blijf weg bij blauwalg.</strong> Een groene of blauwgroene drijflaag of soep is een waarschuwing. Het gif van blauwalg verdwijnt niet door koken.</li>
+              <li><strong className="text-ink">Laat het bezinken en filter het</strong> door een schone doek of een noodfilter.</li>
+              <li><strong className="text-ink">Kook het daarna minstens een paar minuten goed door</strong>, of gebruik daarna nog zuiveringstabletten.</li>
+            </ul>
+            <p className="mt-4 text-dim leading-relaxed">
+              Net als bij regenwater geldt: koken en een eenvoudig filter halen chemische stoffen niet weg. Gebruik slootwater daarom alleen voor een korte noodperiode.
             </p>
             <h2 className="mt-12 font-display text-2xl md:text-3xl font-extrabold tracking-tight">Werkt een waterfilter thuis in een noodsituatie?</h2>
             <p className="mt-4 text-dim leading-relaxed">

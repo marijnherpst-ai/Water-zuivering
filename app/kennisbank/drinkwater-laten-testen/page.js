@@ -45,6 +45,8 @@ const FAQ = [
   ['Hoe neem ik een watermonster voor een loodtest?', 'Laat het water minstens zes uur stilstaan, bijvoorbeeld &rsquo;s nachts. Vang &rsquo;s ochtends het eerste water op in de monsterflesjes van het lab en stuur ze zo snel mogelijk terug. Volg altijd de instructie van het lab zelf.'],
   ['Hoe lang duurt het voor ik de uitslag heb?', 'Dat verschilt per lab en per test. Voor een PFAS-test noemen aanbieders ongeveer tien werkdagen. De uitslag van een loodtest via loodinwatertesten.nl krijg je per mail.'],
   ['Zijn thuistests met teststrips betrouwbaar?', 'Teststrips voor hardheid of pH geven een indicatie, geen exacte meting. Voor lood, PFAS of bacteriën heb je een laboratorium nodig; die stoffen kun je niet betrouwbaar met een strip meten.'],
+  ['Kan ik mijn water laten testen bij de apotheek?', 'Dat verschilt per apotheek. Sommige apotheken nemen een watermonster aan en sturen het door naar een laboratorium. Vraag dan vooraf welk lab het onderzoekt, welke stoffen er gemeten worden en wat het kost. Je kunt ook rechtstreeks een gecertificeerd lab benaderen.'],
+  ['Hoe kies ik een betrouwbaar laboratorium?', 'Kies een lab met een accreditatie, bijvoorbeeld van de Raad voor Accreditatie. Vraag vooraf welke stoffen ze meten, welke methode ze gebruiken en of de uitslag de wettelijke norm vermeldt.'],
   ['Wat doe ik als er te veel lood in mijn water zit?', 'Laat de loden leidingen vervangen. Tot die tijd drinken zwangeren en kinderen tot en met 7 jaar flessenwater. In een huurwoning moet de verhuurder de leidingen vervangen.'],
 ];
 
@@ -57,7 +59,7 @@ export default function Page() {
         image="https://www.water-zuivering.nl/assets/img/cabinet-install.png"
         url="https://www.water-zuivering.nl/kennisbank/drinkwater-laten-testen"
         datePublished="2026-10-27"
-        dateModified="2026-10-27"
+        dateModified="2026-12-01"
         about={{ '@type': 'Thing', name: 'Drinkwateranalyse', sameAs: 'https://nl.wikipedia.org/wiki/Drinkwater' }}
         mentions={[
           { '@type': 'Organization', name: 'Het Waterlaboratorium', url: 'https://www.hetwaterlaboratorium.nl' },
@@ -89,7 +91,7 @@ export default function Page() {
             <KortAntwoord bron={{ naam: 'Rijksoverheid: loden leidingen opsporen en vervangen', url: 'https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/gezonde-en-veilige-leefomgeving/hoe-kan-ik-loden-leidingen-in-mijn-huis-opsporen-en-laten-vervangen' }}>
               Je drinkwaterbedrijf meet het water in jouw gebied zelf en publiceert de uitslagen gratis. Een eigen test is vooral zinvol bij een huis van vóór 1960 (lood, ongeveer 50 euro), bij water uit een eigen put, of als je de PFAS voor jouw adres precies wilt weten (rond 270 euro). Kies altijd een gecertificeerd laboratorium.
             </KortAntwoord>
-            <AuteurRegel bijgewerkt="27 oktober 2026" />
+            <AuteurRegel bijgewerkt="1 december 2026" />
           </div>
         </section>
 
@@ -112,7 +114,7 @@ export default function Page() {
         <section className="relative">
           <div className="max-w-5xl mx-auto px-6 py-16 md:py-20">
             <span className="text-xs font-bold uppercase tracking-widest text-amber-dark">Overzicht</span>
-            <h2 className="mt-3 font-display text-2xl md:text-3xl font-extrabold tracking-tight">Welke watertests zijn er en wat kosten ze?</h2>
+            <h2 className="mt-3 font-display text-2xl md:text-3xl font-extrabold tracking-tight">Watertest prijs: welke tests zijn er en wat kosten ze?</h2>
             <p className="mt-4 text-dim leading-relaxed max-w-3xl">
               Prijzen zoals bekend in oktober 2026. Ze verschillen per lab, dus vraag altijd vooraf naar de actuele prijs en welke stoffen er precies worden gemeten.
             </p>
@@ -137,6 +139,18 @@ export default function Page() {
                   ))}
                 </tbody>
               </table>
+            </div>
+            <div className="max-w-3xl">
+            <h2 className="mt-14 font-display text-2xl md:text-3xl font-extrabold tracking-tight">Kraanwater laten testen als particulier: in 4 stappen</h2>
+              <p className="mt-4 text-dim leading-relaxed">
+                Een drinkwateronderzoek aanvragen is minder ingewikkeld dan het klinkt. Zo pak je het aan:
+              </p>
+              <ol className="mt-4 space-y-3 text-dim leading-relaxed list-decimal pl-5">
+                <li><strong className="text-ink">Zoek eerst de gratis gegevens op.</strong> Je drinkwaterbedrijf publiceert de meetwaarden voor jouw leveringsgebied. Vaak beantwoordt dat je vraag al.</li>
+                <li><strong className="text-ink">Bepaal wat je wilt weten.</strong> Lood uit oude leidingen, PFAS, bacteriën in water uit een eigen put of alleen de hardheid? Elke vraag vraagt om een andere test.</li>
+                <li><strong className="text-ink">Kies een gecertificeerd laboratorium.</strong> Let op een accreditatie, bijvoorbeeld van de Raad voor Accreditatie, en vraag vooraf welke stoffen er gemeten worden en wat het kost.</li>
+                <li><strong className="text-ink">Neem het monster precies volgens de instructie</strong> en stuur het snel terug. Een fout bij het monster nemen geeft een uitslag waar je niets aan hebt.</li>
+              </ol>
             </div>
           </div>
         </section>
@@ -205,7 +219,7 @@ export default function Page() {
             </div>
             <div className="order-1 lg:order-2">
               <span className="text-xs font-bold uppercase tracking-widest text-amber-dark">Thuistests</span>
-              <h2 className="mt-3 font-display text-2xl md:text-3xl font-extrabold tracking-tight">Zelf meten met teststrips of een meter</h2>
+              <h2 className="mt-3 font-display text-2xl md:text-3xl font-extrabold tracking-tight">Zelf drinkwater testen met teststrips of een meter</h2>
               <p className="mt-4 text-dim leading-relaxed">
                 Voor hardheid en zuurgraad kun je goedkoop zelf meten met teststrips of een digitale meter. Handig om te weten hoeveel kalk er in je water zit of om te checken of je filter werkt. Hoe je dat stap voor stap doet, lees je bij <Link href="/kennisbank/waterhardheid-testen" className="underline hover:text-ink">waterhardheid testen</Link>. Wat je waterbedrijf zelf opgeeft, zie je in onze <Link href="/waterhardheid" className="underline hover:text-ink">waterhardheid check per postcode</Link>. Het blijft een indicatie: water dat even in een glas staat, verandert al iets van samenstelling. Meer daarover lees je in <Link href="/kennisbank/ph-kraanwater" className="underline hover:text-ink">pH van kraanwater</Link>.
               </p>

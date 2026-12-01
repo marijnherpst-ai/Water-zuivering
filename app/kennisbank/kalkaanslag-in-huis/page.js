@@ -10,12 +10,13 @@ import FaqSchema from '@/components/FaqSchema';
 
 export const metadata = {
   alternates: { canonical: '/kennisbank/kalkaanslag-in-huis' },
-  title: 'Kalkaanslag in huis: oorzaak en oplossing — Water-zuivering',
+  title: 'Kalkaanslag in huis: oorzaak, verwijderen en voorkomen',
   description:
-    'Wat veroorzaakt kalkaanslag in huis, welke schade richt het aan, en hoe voorkom je het structureel?',
+    'Hoe kalk in je water komt, wat kalkaanslag in huis veroorzaakt, hoe je het per plek verwijdert en voorkomt, en of kalk in water slecht voor je is.',
 };
 
 const FAQ = [
+  ['Waarom zit er kalk in het water?', 'Grondwater lost onderweg door de bodem calcium en magnesium op. Hoe meer kalk in de bodem, hoe harder het water. Drinkwaterbedrijven maken het vaak al wat zachter, maar er blijft altijd wat kalk in.'],
   ['Waar komt kalkaanslag vandaan?', 'Van calcium en magnesium die van nature in het water zitten, vooral in gebieden met hard water. Zodra water verdampt, blijven deze mineralen achter als een witte, korstige laag.'],
   ['Is kalkaanslag gevaarlijk?', 'Nee, het is geen vervuiling in de gevaarlijke zin. Het is een natuurlijk bijproduct van de waterhardheid in jouw regio.'],
   ['Welke schade richt kalkaanslag aan in huis?', 'Kalkaanslag zet zich vast in leidingen, boilers en apparaten zoals de wasmachine en waterkoker. Dat kan hun levensduur verkorten en het energieverbruik verhogen, omdat verwarmingselementen minder efficiënt werken.'],
@@ -27,7 +28,7 @@ export default function Page() {
     <>
       <ArticleSchema
         datePublished="2026-08-08"
-        dateModified="2026-11-16"
+        dateModified="2026-12-01"
         headline="Kalkaanslag in huis: oorzaak en oplossing"
         description="Wat veroorzaakt kalkaanslag in huis, welke schade richt het aan, en hoe voorkom je het structureel?"
         image="https://www.water-zuivering.nl/assets/img/kennisbank/kalkaanslag-in-huis.png"
@@ -55,7 +56,7 @@ export default function Page() {
             <p className="mt-5 text-dim text-lg">
               Die witte aanslag op je kranen en douchekop komt niet uit het niets. Wat is de oorzaak, en wat kun je eraan doen?
             </p>
-            <AuteurRegel bijgewerkt="16 november 2026" />
+            <AuteurRegel bijgewerkt="1 december 2026" />
           </div>
         </section>
 
@@ -67,6 +68,13 @@ export default function Page() {
             </p>
             <p className="mt-4 text-dim leading-relaxed">
               Het is dus geen vervuiling in de gevaarlijke zin — het is gewoon een natuurlijk bijproduct van je plaatselijke waterhardheid.
+            </p>
+            <h3 className="mt-10 font-display text-xl font-bold text-ink">Hoe komt kalk in het water?</h3>
+            <p className="mt-3 text-dim leading-relaxed">
+              Regenwater bevat bijna geen kalk. Zakt het de bodem in, dan stroomt het langs zand, klei, kalksteen en schelpresten. Daarbij lost het calcium en magnesium op. Hoe meer kalk er in de bodem zit en hoe langer het water erdoorheen gaat, hoe harder het grondwater wordt. Daarom verschilt de hardheid per regio en zelfs per productielocatie van het waterbedrijf.
+            </p>
+            <p className="mt-3 text-dim leading-relaxed">
+              Veel drinkwaterbedrijven maken het water al wat zachter voordat het naar je huis gaat. Wat er daarna nog aan kalk in zit, zie je met de <Link href="/waterhardheid" className="underline hover:text-ink">waterhardheid check</Link>.
             </p>
           </div>
         </section>
@@ -119,6 +127,9 @@ export default function Page() {
         <section className="relative bg-surface border-y border-edge">
           <div className="max-w-4xl mx-auto px-6 py-16 md:py-20">
             <h2 className="font-display text-2xl md:text-3xl font-extrabold tracking-tight">Kalkaanslag voorkomen</h2>
+            <p className="mt-4 text-dim leading-relaxed">
+              De kalk zelf kun je niet uit het water houden: die zit er al in als het uit de kraan komt. Wat je wel kunt voorkomen, is dat de kalk zich vastzet. Dat doe je zo:
+            </p>
             <ul className="mt-4 space-y-2 text-dim leading-relaxed list-disc pl-5">
               <li><strong className="text-ink">Droogvegen</strong>: met een douchetrekker of doek na het douchen voorkom je het meeste.</li>
               <li><strong className="text-ink">Regelmatig ontkalken</strong> van waterkoker en koffiezetapparaat, voordat de laag dik wordt.</li>

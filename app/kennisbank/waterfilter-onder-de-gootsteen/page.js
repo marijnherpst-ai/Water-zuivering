@@ -10,12 +10,13 @@ import FaqSchema from '@/components/FaqSchema';
 
 export const metadata = {
   alternates: { canonical: '/kennisbank/waterfilter-onder-de-gootsteen' },
-  title: 'Waterfilter onder de gootsteen — Water-zuivering',
+  title: 'Waterfilter onder de gootsteen: soorten, kosten en eisen',
   description:
-    'Een waterfilter onder de gootsteen: hoe het werkt, wat het kost en waar je op moet letten voor je een keuze maakt.',
+    'Een waterfilter onder de gootsteen of het aanrecht: welke soorten er zijn, wat het kost, wat er in je kastje nodig is en waar je op let bij de keuze.',
 };
 
 const FAQ = [
+  ['Is een waterfilter onder de kraan hetzelfde als onder de gootsteen?', 'Ja, meestal bedoelen mensen hetzelfde: een filtersysteem in het kastje onder de spoelbak, dat gefilterd water naar een kraan op het aanrecht stuurt. Je ziet alleen de kraan, het filter zit uit het zicht.'],
   ['Waarom een waterfilter onder de gootsteen?', 'Het systeem staat direct bij de plek waar je het water gebruikt, blijft uit het zicht en neemt geen aanrechtruimte in, anders dan een filterkan of tafelfilter.'],
   ['Hoeveel ruimte heeft een waterfilter onder de gootsteen nodig?', 'De meeste systemen zijn compact, vaak rond de 10 à 15 cm breed. Het systeem van Water-zuivering meet 10,5 × 42 × 43 cm en past staand of liggend in het kastje.'],
   ['Wat moet er onder het aanrecht aanwezig zijn?', 'Een koudwateraansluiting, de afvoer van de gootsteen en een stopcontact.'],
@@ -27,7 +28,7 @@ export default function Page() {
     <>
       <ArticleSchema
         datePublished="2026-08-08"
-        dateModified="2026-10-21"
+        dateModified="2026-12-01"
         headline="Waterfilter onder de gootsteen: alles wat je moet weten"
         description="Een waterfilter onder de gootsteen: hoe het werkt, wat het kost en waar je op moet letten voor je een keuze maakt."
         image="https://www.water-zuivering.nl/assets/img/kennisbank/waterfilter-onder-de-gootsteen.png"
@@ -55,13 +56,13 @@ export default function Page() {
             <p className="mt-5 text-dim text-lg">
               Een <strong className="text-ink">waterfilter onder de gootsteen</strong> is de populairste keuze in huis. Waarom eigenlijk, en waar moet je op letten?
             </p>
-            <AuteurRegel bijgewerkt="21 oktober 2026" />
+            <AuteurRegel bijgewerkt="1 december 2026" />
           </div>
         </section>
 
         <section className="relative bg-surface border-y border-edge overflow-hidden">
           <div className="max-w-4xl mx-auto px-6 py-16 md:py-20">
-            <h2 className="font-display text-2xl md:text-3xl font-extrabold tracking-tight">Waarom onder de gootsteen?</h2>
+            <h2 className="font-display text-2xl md:text-3xl font-extrabold tracking-tight">Waarom een waterfilter onder de gootsteen of het aanrecht?</h2>
             <p className="mt-4 text-dim leading-relaxed">
               Een systeem onder je aanrecht staat direct bij de plek waar je het water gebruikt, blijft volledig uit het zicht, en neemt geen aanrechtruimte in — in tegenstelling tot een losse tafelfilter of kan. De meeste moderne systemen zijn bovendien compact genoeg om naast je andere spullen in het kastje te passen.
             </p>

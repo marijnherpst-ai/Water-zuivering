@@ -43,6 +43,7 @@ const LETOP = [
 ];
 
 const FAQ = [
+  ['Is een waterkoeler op kraanwater geschikt voor particulieren?', 'Ja. Er zijn leidingwaterkoelers voor thuisgebruik, die je koopt of huurt. Ze hebben een aansluiting op de waterleiding nodig, meestal in de keuken, en vaak een stopcontact in de buurt.'],
   ['Wat kost een waterkoeler voor thuis?', 'Een eenvoudige waterkoeler voor thuis met fles kost bij gespecialiseerde winkels vanaf ongeveer € 125 tot € 200. Daarbij komen de kosten voor de flessen water. Een leidingwaterkoeler is duurder in aanschaf of wordt per maand verhuurd.'],
   ['Wat is beter: een waterkoeler met fles of op de waterleiding?', 'Een koeler op de waterleiding is handiger, want je hoeft geen flessen te sjouwen of te bestellen. Een flessenkoeler kun je overal neerzetten waar een stopcontact is. Op de lange termijn is een leidingwaterkoeler vaak goedkoper.'],
   ['Hoeveel kost het water voor een waterkoeler?', 'Een fles bronwater van ongeveer 19 liter kost bij zakelijke leveranciers rond de € 15 exclusief btw, zo\'n 80 tot 85 cent per liter. Kraanwater kost in 2026 gemiddeld minder dan een halve cent per liter.'],
@@ -56,7 +57,7 @@ export default function Page() {
     <>
       <ArticleSchema
         datePublished="2026-11-06"
-        dateModified="2026-11-06"
+        dateModified="2026-12-01"
         headline="Waterkoeler thuis: met fles, op de leiding of een filterkraan?"
         description="Een waterkoeler met flessen, een leidingwaterkoeler en een filterkraan vergeleken op kosten, gemak, hygiëne en waterkwaliteit."
         image="https://www.water-zuivering.nl/assets/img/3-weg-kraan.png"
@@ -87,14 +88,14 @@ export default function Page() {
             <KortAntwoord>
               Een waterkoeler thuis met fles is makkelijk te plaatsen, maar je betaalt per fles en sjouwt flessen van ongeveer 19 kilo. Een leidingwaterkoeler is handiger, maar duurder in aanschaf of huur. Een filterkraan met osmosesysteem koelt niet, maar levert wel het zuiverste water, zonder flessen en zonder apparaat op het aanrecht.
             </KortAntwoord>
-            <AuteurRegel bijgewerkt="6 november 2026" />
+            <AuteurRegel bijgewerkt="1 december 2026" />
           </div>
         </section>
 
         <section className="relative bg-surface border-y border-edge">
           <div className="max-w-4xl mx-auto px-6 py-16 md:py-20">
             <span className="text-xs font-bold uppercase tracking-widest text-amber-dark">De opties</span>
-            <h2 className="mt-3 font-display text-2xl md:text-3xl font-extrabold tracking-tight">Drie manieren om thuis lekker water te tappen</h2>
+            <h2 className="mt-3 font-display text-2xl md:text-3xl font-extrabold tracking-tight">Soorten waterkoelers voor thuis: drie manieren om water te tappen</h2>
             <h3 className="mt-8 font-display text-xl font-bold text-ink">1. Waterkoeler met fles</h3>
             <p className="mt-3 text-dim leading-relaxed">
               De klassieke waterkoeler die je van kantoor kent: een grote fles bronwater van ongeveer 19 liter staat ondersteboven op een koelapparaat. Je hebt alleen een stopcontact nodig, dus je kunt hem overal neerzetten. Er zijn ook kleinere tafelmodellen voor op het aanrecht. Gespecialiseerde winkels verkopen een <strong className="text-ink">waterkoeler voor thuis</strong> vanaf ongeveer € 125 tot € 200.
@@ -102,9 +103,12 @@ export default function Page() {
             <p className="mt-3 text-dim leading-relaxed">
               Het nadeel zit in de flessen. Die moet je laten bezorgen of zelf halen, sjouwen en op de koeler zetten, en je betaalt statiegeld. Een fles bronwater van 19 liter kost bij zakelijke leveranciers rond de € 15 exclusief btw: zo&apos;n 80 tot 85 cent per liter.
             </p>
-            <h3 className="mt-8 font-display text-xl font-bold text-ink">2. Waterkoeler op de waterleiding</h3>
+            <h3 className="mt-8 font-display text-xl font-bold text-ink">2. Waterkoeler op kraanwater (aangesloten op de leiding)</h3>
             <p className="mt-3 text-dim leading-relaxed">
               Een leidingwaterkoeler wordt aangesloten op je waterleiding en koelt kraanwater. Geen flessen dus, en vaak kun je kiezen voor koud, heet of bruisend water. Er zit meestal een eenvoudig filter in, vaak actief kool, tegen chloor- en leidingsmaak. Leidingwaterkoelers zijn duurder in aanschaf en worden vaak verhuurd met een vast bedrag per maand, inclusief onderhoud.
+            </p>
+            <p className="mt-3 text-dim leading-relaxed">
+              Een variant die veel mensen al in huis hebben, is een koelkast met waterdispenser. Ook die tapt gekoeld kraanwater via een koolfilter. Hoe vaak dat filter eruit moet en wat het tegenhoudt, lees je bij <Link href="/kennisbank/waterfilter-koelkast" className="underline hover:text-ink">waterfilter koelkast</Link>.
             </p>
             <h3 className="mt-8 font-display text-xl font-bold text-ink">3. Filterkraan met osmosesysteem</h3>
             <p className="mt-3 text-dim leading-relaxed">

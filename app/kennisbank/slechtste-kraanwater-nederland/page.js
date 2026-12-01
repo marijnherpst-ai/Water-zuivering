@@ -12,8 +12,8 @@ import FaqSchema from '@/components/FaqSchema';
 
 export const metadata = {
   alternates: { canonical: '/kennisbank/slechtste-kraanwater-nederland' },
-  title: 'Slechtste kraanwater Nederland — Water-zuivering',
-  description: 'Bestaat het slechtste kraanwater van Nederland echt, of is het een broodje-aap-verhaal? We zetten de feiten op een rij.',
+  title: 'Slechtste kraanwater Nederland: bestaat het echt?',
+  description: 'Bestaat het slechtste kraanwater van Nederland echt? Waarom kraanwater per regio anders smaakt, wat wel verschilt en hoe je de kwaliteit bij jou checkt.',
 };
 
 const OORZAKEN = [
@@ -42,7 +42,7 @@ export default function Page() {
     <>
       <ArticleSchema
         datePublished="2026-09-18"
-        dateModified="2026-11-02"
+        dateModified="2026-12-01"
         headline="Is er 'slechtste kraanwater' in Nederland? De feiten"
         description="Verschillen regio-kraanwater in Nederland echt zo sterk in kwaliteit? We zetten de feiten op een rij, los van broodje-aap-verhalen."
         image="https://www.water-zuivering.nl/assets/img/een-kraan.jpg"
@@ -69,7 +69,7 @@ export default function Page() {
             <KortAntwoord>
               Er is geen regio in Nederland met structureel onveilig kraanwater: alle drinkwaterbedrijven moeten aan dezelfde wettelijke normen voldoen. Wel verschillen smaak en hardheid per regio, door de waterbron (grondwater of oppervlaktewater) en het mineraalgehalte. Verhalen over het slechtste kraanwater gaan dus meestal over smaak of kalk, niet over veiligheid.
             </KortAntwoord>
-            <AuteurRegel bijgewerkt="2 november 2026" />
+            <AuteurRegel bijgewerkt="1 december 2026" />
           </div>
         </section>
 
@@ -92,7 +92,17 @@ export default function Page() {
 
         <section className="relative">
           <div className="max-w-4xl mx-auto px-6 py-16 md:py-20">
-            <h2 className="font-display text-2xl md:text-3xl font-extrabold tracking-tight">Wat als je toch verschil proeft?</h2>
+            <h2 className="font-display text-2xl md:text-3xl font-extrabold tracking-tight">Zo check je het kraanwater op jouw adres</h2>
+            <p className="mt-4 text-dim leading-relaxed">
+              Een ranglijst van slecht kraanwater bestaat niet, maar je kunt wel precies opzoeken hoe het water bij jou is. Dat zijn de dingen die per regio echt verschillen:
+            </p>
+            <ul className="mt-4 space-y-2 text-dim leading-relaxed list-disc pl-5">
+              <li><strong className="text-ink">Hardheid:</strong> hoeveel kalk er in je water zit. Zoek het op met de <Link href="/waterhardheid" className="underline hover:text-ink">waterhardheid check per postcode</Link>.</li>
+              <li><strong className="text-ink">PFAS:</strong> welke hoeveelheden er in jouw regio gemeten zijn. Zie de <Link href="/pfas-check" className="underline hover:text-ink">PFAS-check</Link> en de <Link href="/kennisbank/pfas-kaart-nederland" className="underline hover:text-ink">PFAS-kaart van Nederland</Link>.</li>
+              <li><strong className="text-ink">Smaak en geur:</strong> ruikt of smaakt je water vreemd, lees dan <Link href="/kennisbank/kraanwater-smaak-en-geur" className="underline hover:text-ink">kraanwater smaakt of ruikt raar</Link>.</li>
+              <li><strong className="text-ink">Je eigen leidingen:</strong> in huizen van vóór 1960 kunnen nog <Link href="/kennisbank/loden-leidingen" className="underline hover:text-ink">loden leidingen</Link> zitten. Twijfel je, dan kun je je <Link href="/kennisbank/drinkwater-laten-testen" className="underline hover:text-ink">drinkwater laten testen</Link>.</li>
+            </ul>
+            <h2 className="mt-12 font-display text-2xl md:text-3xl font-extrabold tracking-tight">Wat als je toch verschil proeft?</h2>
             <p className="mt-4 text-dim leading-relaxed">
               Als je merkt dat kraanwater in jouw regio een sterke smaak of geur heeft, is dat vaak op te lossen zonder dat er iets mis is met de veiligheid ervan. Een filter dat chloor en organische sporenstoffen weghaalt, verbetert de smaak merkbaar — ongeacht in welke regio je woont.
             </p>

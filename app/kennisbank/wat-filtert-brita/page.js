@@ -103,7 +103,7 @@ export default function Page() {
               Wil je meer tegenhouden dan een kan of kraanfilter doet? Een <Link href="/osmose-waterfilter" className="underline hover:text-ink">osmose waterfilter</Link> haalt ook PFAS, medicijnresten en microplastics eruit. Welk <Link href="/drinkwater-filter" className="underline hover:text-ink">drinkwater filter</Link> bij welk probleem past, zie je in de keuzehulp.
             </p>
             <TussenCta titel="Filteren zonder kan en patronen?">
-              Een osmosesysteem onder het aanrecht filtert direct als je de kraan opendraait. Het voor- en nafilter vervang je elk jaar, het membraan elke 2 jaar.
+              Een osmosesysteem onder het aanrecht filtert direct als je de kraan opendraait. Het voor- en nafilter vervang je elk jaar, het membraan elke 2 jaar. Hoe zo'n <Link href="/kennisbank/waterfilter-onder-de-gootsteen" className="underline hover:text-ink">waterfilter onder de gootsteen</Link> werkt en wat er in je kastje nodig is, lees je in onze uitleg. Gebruik je de filterkan vooral voor je koffie, kijk dan ook bij <Link href="/kennisbank/waterfilter-koffiemachine" className="underline hover:text-ink">waterfilter koffiemachine</Link>.
             </TussenCta>
           </div>
         </section>

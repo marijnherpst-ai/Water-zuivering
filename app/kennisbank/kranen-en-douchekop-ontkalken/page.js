@@ -16,7 +16,8 @@ export const metadata = {
 const G = {
   slug: 'kranen-en-douchekop-ontkalken',
   gepubliceerd: '2026-11-16',
-  bijgewerkt: '16 november 2026',
+  gewijzigd: '2026-12-01',
+  bijgewerkt: '1 december 2026',
   headline: 'Kranen en douchekop ontkalken: zo doe je het',
   description:
     'Kranen en douchekop ontkalken met azijn of citroenzuur, ook zonder losschroeven. Zo houd je uitloop en douchekop schoon en let je op gekleurde kranen.',
@@ -81,6 +82,20 @@ const G = {
       ],
     },
     {
+      kop: 'Douchekraan ontkalken: mengkraan en thermostaatkraan',
+      tekst: [
+        'Bij een douchekraan zit de kalk vooral op de uitloop en op de koppeling van de doucheslang. Bij een gewone mengkraan kun je de uitloop net als bij de keukenkraan in een zakje met azijn zetten. Wrijf de rest van de kraan af met een doek met azijn of citroenzuuroplossing en spoel na.',
+        'Een thermostaatkraan heeft binnenin een thermostaatelement dat gevoelig is voor kalk en zuur. Maak daarom alleen de buitenkant schoon. Draait de knop stroef of klopt de temperatuur niet meer, dan kan het element verkalkt zijn. Bij veel kranen kun je dat los laten maken en ontkalken of vervangen; kijk in de handleiding of laat het aan een installateur over.',
+      ],
+    },
+    {
+      kop: 'Kun je ook de waterleiding ontkalken?',
+      tekst: [
+        'De koperen of kunststof leidingen in je huis raken bij Nederlands kraanwater zelden dicht door kalk. Kalk zet zich vooral af waar water verwarmd wordt of verdampt: in de boiler, de geiser, de waterkoker en op kranen en douchekoppen.',
+        'Zelf je waterleiding ontkalken met azijn of een ontkalker raden we af. Het middel komt dan ook in je drinkwater en kan afdichtingen aantasten. Komt er bij één kraan weinig water uit, ontkalk dan eerst de perlator. Helpt dat niet, of gaat het om de boiler, laat het dan nakijken door een installateur.',
+      ],
+    },
+    {
       kop: 'De perlator herkennen en terugzetten',
       tekst: [
         'De perlator is het zeefje of de luchtmenger voorin de uitloop van je kraan. Daar zit vaak de meeste kalk, en daar merk je het aan een scheef of zwak waterstraaltje.',
@@ -127,6 +142,8 @@ const G = {
     ['Kun je een douchekop ontkalken zonder te demonteren?', 'Ja. Gebruik een zakje met azijn dat je om de douchekop vastmaakt, zodat alle gaatjes in de vloeistof zitten. Laat het ongeveer een uur zitten en spoel daarna goed door.'],
     ['Mag ik een zwarte of gouden kraan met azijn schoonmaken?', 'Wees voorzichtig. Zuur kan gekleurde en geborstelde afwerkingen aantasten. Gebruik een milde, zuurvrije reiniger of volg het onderhoudsadvies van de fabrikant.'],
     ['Kun je een thermostaatkraan ontkalken?', 'Alleen de buitenkant en de uitloop, kort en met een doek. Laat zuur niet in de kraan lopen en volg de handleiding.'],
+    ['Hoe ontkalk je een douchekraan?', 'Zet de uitloop in een zakje met azijn en wrijf de rest van de kraan af met een doek met azijn of citroenzuuroplossing. Bij een thermostaatkraan maak je alleen de buitenkant schoon.'],
+    ['Kun je de waterleiding in huis ontkalken?', 'Dat is zelden nodig en raden we niet zelf aan. Kalk zit vooral in de boiler, apparaten en op kranen. Komt er weinig water uit één kraan, ontkalk dan eerst de perlator.'],
     ['Waarom spuit mijn douchekop scheef?', 'Door kalk in de gaatjes. Ontkalk de douchekop en maak de gaatjes voorzichtig schoon met een zachte borstel.'],
   ],
   gerelateerd: [

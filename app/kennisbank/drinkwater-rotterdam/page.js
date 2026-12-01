@@ -25,7 +25,7 @@ export const metadata = {
 
 const TABEL = [['Waterbedrijf', 'Evides'], ['Bron', 'Maaswater via de spaarbekkens in de Biesbosch'], ['Productie', 'Onder meer Berenplaat (Spijkenisse) en Kralingen'], ['PFAS (Greenpeace, 22 sept. 2026)', 'Hele gemeente donkerrood, boven de RIVM-richtwaarde van 4,4 ng/l'], ['Wettelijke eisen', 'Voldoet volgens Greenpeace en de drinkwaterbedrijven'], ['Openbare watertappunten', 'Meer dan 120 (gemeente Rotterdam)']];
 
-const FAQ = [['Waar komt het drinkwater in Rotterdam vandaan?', 'Van de Maas. Het water staat eerst in de spaarbekkens in de Biesbosch en wordt daarna door Evides gezuiverd, onder meer op de locaties Berenplaat en Kralingen.'], ['Is kraanwater in Rotterdam veilig om te drinken?', 'Ja. Het voldoet aan de wettelijke eisen, en zowel Greenpeace als het RIVM blijft adviseren kraanwater te drinken. Wel ligt de PFAS-waarde volgens de Greenpeace-analyse boven de RIVM-richtwaarde.'], ['Zit er PFAS in het drinkwater van Rotterdam?', 'Ja. Greenpeace plaatste op 22 september 2026 de hele gemeente in de hoogste categorie, donkerrood. Dat is ruim boven de RIVM-richtwaarde van 4,4 ng/l.'], ['Welk waterbedrijf heeft Rotterdam?', 'Evides levert het drinkwater in Rotterdam. Bij hen regel je je aansluiting, rekening en meterstanden.'], ['Hoe hard is het water in Rotterdam?', 'Dat verschilt per productielocatie. Evides geeft de precieze waterhardheid voor jouw postcode via Mijn waterhardheid.'], ['Waar vind ik watertappunten in Rotterdam?', 'Rotterdam heeft meer dan 120 gratis openbare watertappunten. De locaties staan op de kaart van de gemeente, en Evides heeft een overzicht met ook tappunten van anderen.']];
+const FAQ = [['Wie is de waterleverancier in Rotterdam?', 'Evides. Dat waterbedrijf levert het drinkwater in Rotterdam en de regio. Bij Evides regel je je aansluiting, rekening en verhuizing.'], ['Kun je in Rotterdam zelf een waterleverancier kiezen?', 'Nee. In Nederland heeft elk gebied volgens de Drinkwaterwet één drinkwaterbedrijf. In Rotterdam is dat Evides.'], ['Waar komt het drinkwater in Rotterdam vandaan?', 'Van de Maas. Het water staat eerst in de spaarbekkens in de Biesbosch en wordt daarna door Evides gezuiverd, onder meer op de locaties Berenplaat en Kralingen.'], ['Is kraanwater in Rotterdam veilig om te drinken?', 'Ja. Het voldoet aan de wettelijke eisen, en zowel Greenpeace als het RIVM blijft adviseren kraanwater te drinken. Wel ligt de PFAS-waarde volgens de Greenpeace-analyse boven de RIVM-richtwaarde.'], ['Zit er PFAS in het drinkwater van Rotterdam?', 'Ja. Greenpeace plaatste op 22 september 2026 de hele gemeente in de hoogste categorie, donkerrood. Dat is ruim boven de RIVM-richtwaarde van 4,4 ng/l.'], ['Welk waterbedrijf heeft Rotterdam?', 'Evides levert het drinkwater in Rotterdam. Bij hen regel je je aansluiting, rekening en meterstanden.'], ['Hoe hard is het water in Rotterdam?', 'Dat verschilt per productielocatie. Evides geeft de precieze waterhardheid voor jouw postcode via Mijn waterhardheid.'], ['Waar vind ik watertappunten in Rotterdam?', 'Rotterdam heeft meer dan 120 gratis openbare watertappunten. De locaties staan op de kaart van de gemeente, en Evides heeft een overzicht met ook tappunten van anderen.']];
 
 export default function Page() {
   return (
@@ -36,7 +36,7 @@ export default function Page() {
         image="https://www.water-zuivering.nl/assets/img/twee-kranen.jpg"
         url="https://www.water-zuivering.nl/kennisbank/drinkwater-rotterdam"
         datePublished="2026-11-02"
-        dateModified="2026-11-02"
+        dateModified="2026-12-01"
         about={{ '@type': 'City', name: 'Rotterdam' }}
       />
       <BreadcrumbSchema
@@ -64,7 +64,7 @@ export default function Page() {
             <KortAntwoord bron={{ naam: 'Evides: historie van het waterbedrijf', url: 'https://www.evides.nl/over-evides/de-organisatie/historie-van-evides-waterbedrijf/het-begin/het-vervolg' }}>
               Drinkwater Rotterdam komt van Evides en wordt gemaakt van Maaswater dat eerst in de spaarbekkens in de Biesbosch staat. Het water voldoet aan de wettelijke eisen. Wel plaatste Greenpeace in september 2026 heel Rotterdam in de hoogste PFAS-categorie, boven de RIVM-richtwaarde van 4,4 ng/l. Greenpeace en het RIVM blijven kraanwater drinken adviseren.
             </KortAntwoord>
-            <AuteurRegel bijgewerkt="2 november 2026" />
+            <AuteurRegel bijgewerkt="1 december 2026" />
           </div>
         </section>
 
@@ -123,9 +123,12 @@ export default function Page() {
         </section>
         <section className="relative">
           <div className="max-w-4xl mx-auto px-6 py-16 md:py-20">
-            <h2 className="font-display text-2xl md:text-3xl font-extrabold tracking-tight">Waterbedrijf, hardheid en storingen in Rotterdam</h2>
+            <h2 className="font-display text-2xl md:text-3xl font-extrabold tracking-tight">Waterleverancier in Rotterdam: Evides, hardheid en storingen</h2>
             <p className="mt-4 text-dim leading-relaxed">
               Voor drinkwater Rotterdam is <strong className="text-ink">Evides het waterbedrijf</strong>. Daar ga je naartoe voor je rekening, meterstanden en vragen over je aansluiting.
+            </p>
+            <p className="mt-4 text-dim leading-relaxed">
+              Een waterleverancier kies je in Nederland niet zelf, zoals bij stroom of gas. Volgens de Drinkwaterwet heeft elk gebied één drinkwaterbedrijf. Ga je in Rotterdam wonen, dan wordt Evides automatisch je waterleverancier. Je geeft je verhuizing en de meterstand door aan Evides, en vanaf dat moment krijg je de waterrekening op je eigen naam.
             </p>
             <ul className="mt-4 space-y-2 text-dim leading-relaxed list-disc pl-5">
               <li><strong className="text-ink">Hardheid:</strong> die verschilt per productielocatie. Evides geeft de hardheid voor jouw postcode op via &apos;Mijn waterhardheid&apos;. Dat is betrouwbaarder dan een gemiddelde voor de hele stad. Met onze <Link href="/waterhardheid" className="underline hover:text-ink">waterhardheid check</Link> zie je ook direct welk waterbedrijf op jouw adres levert. Evides legt uit dat Maaswater in de spaarbekkens deels zachter wordt. De waarden per productielocatie en postcodegebied vind je op <Link href="/waterhardheid/rotterdam" className="underline hover:text-ink">waterhardheid Rotterdam</Link>.</li>

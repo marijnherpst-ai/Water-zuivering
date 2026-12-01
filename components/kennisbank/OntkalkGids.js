@@ -52,7 +52,7 @@ export default function OntkalkGids({ g }) {
     <>
       <ArticleSchema
         datePublished={g.gepubliceerd}
-        dateModified={g.gepubliceerd}
+        dateModified={g.gewijzigd || g.gepubliceerd}
         headline={g.headline}
         description={g.description}
         image={`${BASIS}${afbeelding}`}

@@ -29,7 +29,7 @@ export default function Page() {
     <>
       <ArticleSchema
         datePublished="2026-09-18"
-        dateModified="2026-11-02"
+        dateModified="2026-12-01"
         headline="Osmosewater maken: kan dat gewoon thuis?"
         description="Osmosewater maken doe je met een omgekeerde-osmose-installatie. Hoe dat thuis werkt, wat je nodig hebt en of het de moeite waard is."
         image="https://www.water-zuivering.nl/assets/img/glas-water.webp"
@@ -56,7 +56,7 @@ export default function Page() {
             <KortAntwoord>
               Osmosewater maak je thuis met een omgekeerde-osmosesysteem onder het aanrecht. Kraanwater wordt onder druk door een membraan met poriën van 0,0001 micron geperst; PFAS, zware metalen, bacteriën en microplastics blijven achter. Zonder zo'n apparaat lukt het niet. Is het systeem aangesloten, dan tap je onbeperkt osmosewater uit je eigen kraan.
             </KortAntwoord>
-            <AuteurRegel bijgewerkt="2 november 2026" />
+            <AuteurRegel bijgewerkt="1 december 2026" />
           </div>
         </section>
 
@@ -75,7 +75,16 @@ export default function Page() {
 
         <section className="relative">
           <div className="max-w-4xl mx-auto px-6 py-16 md:py-20">
-            <h2 className="font-display text-2xl md:text-3xl font-extrabold tracking-tight">Is het de moeite waard?</h2>
+            <h2 className="font-display text-2xl md:text-3xl font-extrabold tracking-tight">Hoe maak je osmosewater? Zo gaat het stap voor stap</h2>
+            <p className="mt-4 text-dim leading-relaxed">Zelf osmosewater maken gebeurt in een paar stappen die het systeem automatisch doorloopt, zodra je de kraan opendraait:</p>
+            <ol className="mt-4 space-y-3 text-dim leading-relaxed list-decimal pl-5">
+              <li><strong className="text-ink">Voorfilter.</strong> Het kraanwater gaat eerst door een voorfilter van katoen en koolblok (1 micron). Dat vangt zand, roest en slib op en haalt restjes chloor weg, zodat het membraan langer meegaat.</li>
+              <li><strong className="text-ink">Membraan.</strong> Het water wordt onder druk door het osmosemembraan geperst, met poriën van 0,0001 micron. Alleen watermoleculen komen erdoor; stoffen als PFAS, kalk en zware metalen blijven achter.</li>
+              <li><strong className="text-ink">Afvoer.</strong> Wat het membraan tegenhoudt, spoelt met een deel van het water weg naar de afvoer. Zo raakt het membraan niet verstopt.</li>
+              <li><strong className="text-ink">Nafilter.</strong> Een nafilter maakt de smaak frisser. Bij de variant met mineralen komen er weer wat calcium en magnesium bij.</li>
+              <li><strong className="text-ink">Tappen.</strong> Het osmosewater komt uit een aparte kraan of een 3-weg kraan. Ons systeem werkt zonder opslagtank en levert 1,58 liter per minuut.</li>
+            </ol>
+            <h2 className="mt-12 font-display text-2xl md:text-3xl font-extrabold tracking-tight">Is het de moeite waard?</h2>
             <p className="mt-4 text-dim leading-relaxed">Vergeleken met flessenwater of een reisfilter is thuis osmosewater maken op termijn goedkoper en gemakkelijker: geen sjouwen, geen plastic, en onbeperkt zuiver water zodra het systeem is aangesloten. De belangrijkste afweging is de eenmalige aanschaf- en installatiekost tegenover wat je nu al uitgeeft aan flessenwater. Wil je osmose eerst vergelijken met een filterkan of een filter op de kraan, lees dan welk <Link href="/waterfilter" className="underline hover:text-ink">waterfilter</Link> bij jou past.</p>
             <p className="mt-4 text-dim leading-relaxed">Meer weten over hoe zo'n systeem er precies uitziet? Bekijk onze <Link href="/osmosesysteem" className="underline hover:text-ink">osmosesysteem-pagina</Link>, lees over <Link href="/waterzuivering-voor-thuis" className="underline hover:text-ink">waterzuivering voor thuis</Link> of bekijk hoe de <Link href="/osmose-installatie" className="underline hover:text-ink">osmose installatie</Link> verloopt.</p>
             <TussenCta titel="Osmosewater uit je eigen kraan?">

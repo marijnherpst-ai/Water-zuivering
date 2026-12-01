@@ -25,7 +25,7 @@ export const metadata = {
 
 const TABEL = [['Kraanwater, zacht', 'Weinig kalk', 'Meestal prima'], ['Kraanwater, hard', 'Verkalkt sneller, filter of vaker ontkalken', 'Kan zwaarder of minder fris smaken'], ['Water met filterpatroon', 'Minder kalk, vervang op tijd', 'Vaak frisser'], ['Osmosewater met mineralen', 'Weinig kalk, volg de handleiding', 'Voller dan puur osmosewater, proef zelf'], ['Puur osmosewater of gedestilleerd water', 'Geen kalk, maar check de handleiding', 'Vaak vlak']];
 
-const FAQ = [['Is een waterfilter koffiemachine nodig?', 'Niet altijd. Bij hard water is het vaak de moeite waard, omdat het kalk in de machine vermindert. Bij zacht water is het voordeel kleiner. Kijk ook in de handleiding van je machine.'], ['Hoe vaak vervang je een waterfilter van een koffiemachine?', 'De meeste fabrikanten noemen ongeveer elke 2 maanden, bij hard water of veel gebruik eerder. Sommige machines geven zelf een signaal.'], ['Moet ik nog ontkalken met een waterfilter?', 'Meestal wel, alleen minder vaak. Een filter haalt niet alle kalk weg. Volg de ontkalkmelding of de handleiding van je machine.'], ['Mag osmosewater in een koffiemachine?', 'Dat hangt af van je machine. Puur osmosewater bevat bijna geen mineralen, wat vlakke koffie kan geven. Kijk in de handleiding, en overweeg water met toegevoegde mineralen.'], ['Wat is het beste water voor koffie?', 'Water met een beetje mineralen en weinig kalk. De Specialty Coffee Association mikt op ongeveer 150 mg/l opgeloste stoffen. Thuis gaat het vooral om frisse smaak en een machine die niet verkalkt.'], ['Past elk waterfilter in mijn koffiemachine?', 'Nee. Filters zijn meestal gemaakt voor bepaalde merken of series. Controleer het typenummer van je machine voor je koopt.']];
+const FAQ = [['Heeft een koffiezetapparaat een waterfilter nodig?', 'Niet per se. Veel filterkoffiezetapparaten en cupmachines hebben geen eigen filter. Ontkalk ze dan regelmatig volgens de handleiding, of gebruik gefilterd water in het reservoir.'], ['Is een waterfilter koffiemachine nodig?', 'Niet altijd. Bij hard water is het vaak de moeite waard, omdat het kalk in de machine vermindert. Bij zacht water is het voordeel kleiner. Kijk ook in de handleiding van je machine.'], ['Hoe vaak vervang je een waterfilter van een koffiemachine?', 'De meeste fabrikanten noemen ongeveer elke 2 maanden, bij hard water of veel gebruik eerder. Sommige machines geven zelf een signaal.'], ['Moet ik nog ontkalken met een waterfilter?', 'Meestal wel, alleen minder vaak. Een filter haalt niet alle kalk weg. Volg de ontkalkmelding of de handleiding van je machine.'], ['Mag osmosewater in een koffiemachine?', 'Dat hangt af van je machine. Puur osmosewater bevat bijna geen mineralen, wat vlakke koffie kan geven. Kijk in de handleiding, en overweeg water met toegevoegde mineralen.'], ['Wat is het beste water voor koffie?', 'Water met een beetje mineralen en weinig kalk. De Specialty Coffee Association mikt op ongeveer 150 mg/l opgeloste stoffen. Thuis gaat het vooral om frisse smaak en een machine die niet verkalkt.'], ['Past elk waterfilter in mijn koffiemachine?', 'Nee. Filters zijn meestal gemaakt voor bepaalde merken of series. Controleer het typenummer van je machine voor je koopt.']];
 
 export default function Page() {
   return (
@@ -36,7 +36,7 @@ export default function Page() {
         image="https://www.water-zuivering.nl/assets/img/mineraalfilter.jpg"
         url="https://www.water-zuivering.nl/kennisbank/waterfilter-koffiemachine"
         datePublished="2026-11-02"
-        dateModified="2026-11-02"
+        dateModified="2026-12-01"
         about={{ '@type': 'Thing', name: 'Waterfilter voor koffiemachines' }}
       />
       <BreadcrumbSchema
@@ -64,7 +64,7 @@ export default function Page() {
             <KortAntwoord bron={{ naam: 'Keukenloods: waterfilter koffiemachine vervangen', url: 'https://www.keukenloods.nl/advies/koffiezetapparaten/hoe-vaak-moet-je-het-waterfilter-van-je-koffiemach/' }}>
               Een waterfilter in je koffiemachine vermindert vooral kalk en verbetert de smaak van het water. Dat is het meest zinvol bij hard water. De meeste fabrikanten adviseren het filter ongeveer elke 2 maanden te vervangen, bij hard water of veel gebruik eerder. Volg altijd de handleiding van je machine.
             </KortAntwoord>
-            <AuteurRegel bijgewerkt="2 november 2026" />
+            <AuteurRegel bijgewerkt="1 december 2026" />
           </div>
         </section>
 
@@ -138,7 +138,14 @@ export default function Page() {
 
         <section className="relative">
           <div className="max-w-4xl mx-auto px-6 py-16 md:py-20">
-            <h2 className="font-display text-2xl md:text-3xl font-extrabold tracking-tight">Welk water voor je koffiemachine?</h2>
+            <h2 className="font-display text-2xl md:text-3xl font-extrabold tracking-tight">Waterfilter in een koffiezetapparaat of cupmachine</h2>
+            <p className="mt-4 text-dim leading-relaxed">
+              Een waterfilter zit vooral in volautomatische espressomachines en in sommige pistonmachines. Veel gewone filterkoffiezetapparaten en cupmachines hebben geen eigen waterfilter in het reservoir. Kijk in de handleiding of je model er een heeft, of dat er een los filter voor te koop is.
+            </p>
+            <p className="mt-4 text-dim leading-relaxed">
+              Heeft je koffiezetapparaat geen filter, dan is regelmatig ontkalken de belangrijkste manier om het apparaat goed te houden. Hoe je dat doet, lees je bij <Link href="/kennisbank/koffiezetapparaat-ontkalken" className="underline hover:text-ink">koffiezetapparaat ontkalken</Link>. Je kunt ook gefilterd water uit een kan of uit de kraan in het reservoir doen.
+            </p>
+            <h2 className="mt-12 font-display text-2xl md:text-3xl font-extrabold tracking-tight">Welk water voor je koffiemachine?</h2>
             <div className="mt-6 overflow-x-auto rounded-2xl border border-edge">
               <table className="w-full text-sm text-left">
                 <thead className="bg-surface text-ink">
