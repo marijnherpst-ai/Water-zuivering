@@ -166,7 +166,7 @@ export default function Page() {
             </p>
             <h3 className="mt-8 font-display text-xl font-bold">Kan in de koelkast</h3>
             <p className="mt-3 text-dim leading-relaxed">
-              Een kan koud water in de koelkast is handig, vooral in de zomer. Bij ongeveer 4 graden blijft kraanwater 3 dagen tot een week goed. Twee dingen helpen: dek de kan af met een deksel, zodat er geen geurtjes en bacteriën uit de koelkast bij komen, en schenk uit in een glas in plaats van uit de kan te drinken.
+              Een kan koud water in de koelkast is handig, vooral in de zomer. Bij ongeveer 4 graden blijft kraanwater 3 dagen tot een week goed. Twee dingen helpen: dek de kan af met een deksel, zodat er geen geurtjes en bacteriën uit de koelkast bij komen, en schenk uit in een glas in plaats van uit de kan te drinken. Heb je een koelkast met waterdispenser? Lees dan hoe vaak het filter eruit moet bij <Link href="/kennisbank/waterfilter-koelkast" className="underline hover:text-ink">waterfilter koelkast</Link>.
             </p>
             <h3 className="mt-8 font-display text-xl font-bold">Flesje in de auto</h3>
             <p className="mt-3 text-dim leading-relaxed">

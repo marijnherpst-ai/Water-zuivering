@@ -75,7 +75,7 @@ export default function Page() {
               <strong className="text-ink">Bruisend water</strong> is voor veel mensen dé manier om meer water te drinken. Maar wat is het precies, is het verschil met spuitwater of sodawater groot, en is al dat koolzuur wel goed voor je tanden? Hier lees je het antwoord, plus hoe je bruisend water zelf maakt van kraanwater.
             </p>
             <KortAntwoord bron={{ naam: 'Voedingscentrum: water', url: 'https://www.voedingscentrum.nl/encyclopedie/water.aspx' }}>
-              Bruisend water is water met opgelost koolzuurgas (CO₂). Het is net zo gezond als plat water: het Voedingscentrum rekent water met en zonder prik tot de Schijf van Vijf. Het is iets zuurder, maar niet slecht voor je tanden. Pas op met smaakjes waar citroenzuur in zit.
+              Bruisend water is water met opgelost koolzuurgas (CO₂). Het is net zo gezond als plat water: het Voedingscentrum rekent water met en zonder prik tot de Schijf van Vijf. Het is iets zuurder, maar niet slecht voor je tanden. Pas op met smaakjes waar citroenzuur in zit. Zelf een smaakje maken zonder suiker? Kijk bij <Link href="/kennisbank/fruitwater-maken" className="underline hover:text-ink">fruitwater maken</Link>.
             </KortAntwoord>
             <AuteurRegel bijgewerkt="12 november 2026" />
           </div>

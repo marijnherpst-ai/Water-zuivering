@@ -27,6 +27,27 @@ const ARTICLES = [
     excerpt: 'Wanneer het veilig is, wat eau non potable betekent en hoe je de chloorsmaak kwijtraakt.',
   },
   {
+    href: '/kennisbank/waterfilter-koelkast',
+    image: '/assets/img/glas-water.webp',
+    category: 'Filters',
+    title: 'Waterfilter koelkast: wat doet het en wanneer vervang je het?',
+    excerpt: 'Wat het filter in een koelkast met waterdispenser tegenhoudt, hoe vaak je het vervangt en wat het kost.',
+  },
+  {
+    href: '/kennisbank/water-met-citroen',
+    image: '/assets/img/glas-water.webp',
+    category: 'Drinkwater',
+    title: 'Is water met citroen gezond? Dit klopt er wel en niet van',
+    excerpt: 'Welke claims over citroenwater kloppen, en hoe je je tanden beschermt.',
+  },
+  {
+    href: '/kennisbank/fruitwater-maken',
+    image: '/assets/img/glas-water.webp',
+    category: 'Drinkwater',
+    title: 'Fruitwater maken: 12 combinaties voor water met een smaakje',
+    excerpt: 'Lekkere combinaties, de juiste verhoudingen, trektijd en bewaren.',
+  },
+  {
     href: '/kennisbank/alkalisch-water',
     image: '/assets/img/glas-water.webp',
     category: 'Drinkwater',
